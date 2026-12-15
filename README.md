@@ -98,4 +98,5 @@ Shonen Clash is a **non-commercial fan-made project**. All characters, names, an
 
 ## 📄 License
 
-<!-- Choose a license for the code you wrote yourself, e.g. MIT -->
+The code written for this project is released under the [GNU General Public License v3.0](LICENSE).
+Characters, names, and third-party assets remain the property of their respective owners.
