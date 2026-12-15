@@ -20,8 +20,8 @@
 ## ✨ Features
 
 ### Game Modes
-- **Tag Mode**: build a team of several fighters with *assist* and *switch* mechanics, complete with cut-ins and entrance effects. HP, ki, reverse action, and spirit drive are shared across the team.
-- **Mosou Mode**: a wave-based horde mode with a dedicated HUD (player panel, HP, Qi, and energy meters).
+- **Tag Team Mode**: build a team of several fighters with *assist* and *switch* mechanics, complete with cut-ins and entrance effects. HP, ki, reverse action, and spirit drive are shared across the team.
+- **Revamped Mosou Mode**: a wave-based horde mode with a dedicated HUD (player panel, HP, Qi, and energy meters).
 - **LAN Multiplayer** *(in development)*: play together over a local network.
 
 ### UI & Controls
@@ -36,18 +36,16 @@
 
 ### Online Updates
 - In-game update checks straight from GitHub, with dialogs styled after Bleach: Rebirth of Souls.
-- **Fighter** assets are downloaded online from GitHub on first launch, which keeps the APK size small.
 
 ## 📲 Installation (Android)
 
 1. Go to the [Releases](https://github.com/RizkyRaya/Shonen-Clash/releases) page and download the latest APK.
 2. Allow **installation from unknown sources** in your device settings.
 3. Install the APK and launch the game.
-4. On first launch, the game will download the fighter assets. The download is large, so a **Wi-Fi** connection and enough free storage are recommended.
 
 ## 🛠️ Development
 
-This project does not use a Flash Builder project. ActionScript code is edited directly in **[JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler)** on `Final Flash.swf`, then packaged as an AIR application for Android.
+This project does not use a Flash Builder project. ActionScript code is edited directly in **[JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler)** on `launchWUFAN.swf`, then packaged as an AIR application for Android.
 
 ### Code structure (overview)
 
@@ -70,9 +68,10 @@ MUGEN stages are converted into a `maps/<id>/` folder containing `stage.json`, P
 
 ## 🗺️ Roadmap
 
-- [ ] LAN Multiplayer
+- [ ] Online Multiplayer
 - [ ] Performance optimization for MUGEN stages (RAM/CPU)
-- [ ] More characters and stages
+- [ ] Kikkon Move
+- [ ] Improved Visual Graphics
 - [ ] UI and animation polish
 
 ## 🤝 Contributing
