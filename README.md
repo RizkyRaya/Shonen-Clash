@@ -1,4 +1,4 @@
-# ⚔️ Shonen Clash
+# ⚔️ Shonen Clash:Remake
 
 > A 2D mobile fighting game featuring a crossover of shonen anime characters, built with ActionScript 3 (Adobe AIR) for Android.
 
